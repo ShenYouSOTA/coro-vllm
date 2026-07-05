@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "feature": "implement-minimal-cpp-frontend-and-wrapper",
+  "mode": "full",
+  "status": "draft",
+  "current_step": "write_tasks",
+  "affects": [
+    "xmake.lua",
+    "src/main.cpp",
+    "src/server/",
+    "src/http/",
+    "src/zmq/",
+    "src/openai/",
+    "python/wrapper.py",
+    "benchmarks/README.md"
+  ],
+  "completed": [
+    "proposal_complete"
+  ],
+  "pending": [
+    "tasks_complete",
+    "implementation_complete",
+    "skill_updated",
+    "index_regenerated",
+    "tests_passed",
+    "verification_passed",
+    "archived"
+  ],
+  "blocked_by": [
+    "missing_tasks"
+  ],
+  "last_updated": "2026-07-05T07:10:00.000Z"
+}

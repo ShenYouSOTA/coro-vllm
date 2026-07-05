@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "generated": "2026-07-05T07:02:50.071Z",
+  "git_commit": null,
+  "active_changes": [],
+  "stats": {
+    "totalFiles": 2,
+    "totalModules": 2,
+    "totalSections": 9
+  },
+  "modules": {
+    "docs": {
+      "file": ".ospec/docs/SKILL.md",
+      "title": "http-server Docs Hub",
+      "tags": [
+        "docs",
+        "project",
+        "planning",
+        "api"
+      ],
+      "sections": {
+        "Documentation Hub": {
+          "level": 1,
+          "title": "Documentation Hub",
+          "start": 1,
+          "end": 43
+        },
+        "Navigation": {
+          "level": 2,
+          "title": "Navigation",
+          "start": 43,
+          "end": 530
+        }
+      }
+    },
+    "coro-vllm": {
+      "file": ".ospec/SKILL.md",
+      "title": "coro-vllm Project",
+      "tags": [
+        "ospec",
+        "project",
+        "full",
+        "coro-vllm",
+        "vllm",
+        "cpp23"
+      ],
+      "sections": {
+        "coro-vllm": {
+          "level": 1,
+          "title": "coro-vllm",
+          "start": 1,
+          "end": 37
+        },
+        "Project Overview": {
+          "level": 2,
+          "title": "Project Overview",
+          "start": 37,
+          "end": 369
+        },
+        "Tech Stack": {
+          "level": 2,
+          "title": "Tech Stack",
+          "start": 369,
+          "end": 544
+        },
+        "Architecture": {
+          "level": 2,
+          "title": "Architecture",
+          "start": 544,
+          "end": 816
+        },
+        "Navigation": {
+          "level": 2,
+          "title": "Navigation",
+          "start": 816,
+          "end": 1297
+        },
+        "Plugin Gates": {
+          "level": 2,
+          "title": "Plugin Gates",
+          "start": 1297,
+          "end": 1642
+        },
+        "Active Changes": {
+          "level": 2,
+          "title": "Active Changes",
+          "start": 1642,
+          "end": 1855
+        }
+      }
+    }
+  },
+  "tagIndex": {
+    "docs": [
+      "docs"
+    ],
+    "project": [
+      "coro-vllm",
+      "docs"
+    ],
+    "planning": [
+      "docs"
+    ],
+    "api": [
+      "docs"
+    ],
+    "ospec": [
+      "coro-vllm"
+    ],
+    "full": [
+      "coro-vllm"
+    ],
+    "coro-vllm": [
+      "coro-vllm"
+    ],
+    "vllm": [
+      "coro-vllm"
+    ],
+    "cpp23": [
+      "coro-vllm"
+    ]
+  }
+}

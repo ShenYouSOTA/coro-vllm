@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "feature": "research-vllm-engine-api-and-architecture",
+  "mode": "full",
+  "status": "archived",
+  "current_step": "archived",
+  "affects": [
+    "docs/project/architecture.md",
+    "docs/project/module-map.md",
+    "docs/project/tech-stack.md",
+    "docs/project/api-overview.md",
+    "docs/project/overview.md",
+    ".ospec/SKILL.md",
+    ".ospec/SKILL.index.json"
+  ],
+  "completed": [
+    "archived",
+    "implementation_complete",
+    "index_regenerated",
+    "proposal_complete",
+    "skill_updated",
+    "tasks_complete",
+    "tests_passed",
+    "verification_passed"
+  ],
+  "pending": [],
+  "blocked_by": [],
+  "last_updated": "2026-07-05T07:02:50.037Z"
+}
